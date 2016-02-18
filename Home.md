@@ -5,7 +5,7 @@ Welcome to the react-native-tips-tricks wiki!
 The picker module can be grabbed from https://github.com/marcshilling/react-native-image-picker, also follow the guide their.
 
 Basic code as follows:
-    const options = {
+       const options = {
 	      	title: "Chọn ảnh cho món ăn",
 	      	cancelButtonTitle: 'Hủy',
   			takePhotoButtonTitle: 'Chụp ảnh mới...',
