@@ -1,0 +1,1 @@
+https://github.com/facebook/react-native/issues/3076
