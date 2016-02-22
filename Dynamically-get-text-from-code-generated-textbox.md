@@ -1,4 +1,4 @@
-1. Code to create new textbox and add it to the render function
+**Code to create new textbox and add it to the render function**
 
          var newIngredientRow = (<View key={newIngredientKey} style={lugagistyle.col}>
 									**<TextInput**
@@ -19,7 +19,7 @@
 			ingredientListUI: totalIngredientRow 
 		});
 
-From this code, you can see that I have a `TextInput` component inside a bigger custom component, and its onChange event is `this.setTextInputSelftValue.bind(this, newTextIngredientKey)`. Note that the array `totalIngredientRow` is my global array to contains all the code-generated custom components, you can use `state` instead.
+From this code, you can see that I have a `TextInput` component inside a bigger custom component `newIngredientRow`, and its onChange event is `this.setTextInputSelftValue.bind(this, newTextIngredientKey)`. Note that the array `totalIngredientRow` is my global array to contains all the code-generated custom components, you can use `state` instead.
 
 The function `setTextInputSelftValue` is as follow:
 
