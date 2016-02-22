@@ -1,12 +1,12 @@
 **Code to create new textbox and add it to the render function**
 
          var newIngredientRow = (<View key={newIngredientKey} style={lugagistyle.col}>
-									**<TextInput**
-									    **style={[lugagistyle.formInput, lugagistyle.col8]}**
-									    **value={this.state.searchString}**
-									    **onChange={this.setTextInputSelftValue.bind(this, newTextIngredientKey)}**
-									    **key={newTextIngredientKey}**
-									    **placeholder='Nhập tên nguyên liệu vào đây'/>**
+									<TextInput
+									    style={[lugagistyle.formInput, lugagistyle.col8]}
+									    value={this.state.searchString}
+									    onChange={this.setTextInputSelftValue.bind(this, newTextIngredientKey)}
+									    key={newTextIngredientKey}
+									    placeholder='Nhập tên nguyên liệu vào đây'/>**
 									{deleteIngredientButton}
 									<View style={lugagistyle.separator}/>
 								</View>);
@@ -19,7 +19,9 @@
 			ingredientListUI: totalIngredientRow 
 		});
 
-From this code, you can see that I have a `TextInput` component inside a bigger custom component `newIngredientRow`, and its onChange event is `this.setTextInputSelftValue.bind(this, newTextIngredientKey)`. Note that the array `totalIngredientRow` is my global array to contains all the code-generated custom components, you can use `state` instead.
+From this code, you can see that I have a `TextInput` component inside a bigger custom component `newIngredientRow`, and its onChange event is `this.setTextInputSelftValue.bind(this, newTextIngredientKey)`. Note that the array `totalIngredientRow` is my global array to contains all the code-generated custom components, you can use `state` instead. 
+
+For each of the TextBox, I assign a unique key for it by using prop `key={newTextIngredientKey}`. This `newTextIngredientKey` can be anything you like, say 'textbox' + a number, 'hahaha' + number... Key is important for us to pin point the exact component that we need to access. 
 
 The function `setTextInputSelftValue` is as follow:
 
