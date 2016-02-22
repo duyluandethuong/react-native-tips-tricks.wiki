@@ -26,12 +26,12 @@ The function `setTextInputSelftValue` is as follow:
     setTextInputSelftValue: function(textIngredientKey, event) {
 	  	for (var i=0; i < totalIngredientRow.length; i++) {
 			if (totalIngredientRow[i].props.children[0].key == textIngredientKey) {
-				totalIngredientRow[i].props.children[0].props.value = event.nativeEvent.text;
+				totalIngredientRow[i].props.children[0].props.value = event.nativeEvent.text; //Set the text value for the textbox whenever the user start typing
 			}
 		}
 	},
 
-What this function does is that it goes to my global array (or state, if you want) to look up the `TextInput` component. Since each of my custom component has a TextInput component inside it as the first element, so the index will be 0. That is why we have totalIngredientRow[i].props.children**[0]**. In your case, the index may be different, depending on the location of the `TextInput` relative to its parent structure.
+What this function does is that it goes to my global array (or state, if you want) to look up the `TextInput` component. Since each of my custom component has a TextInput component inside it as the **first** element, so the index will be 0. That is why we have `totalIngredientRow[i].props.children**[0]**`. In your case, the index may be different, depending on the _**location**_ of the `TextInput` relative to its parent structure.
 
 Then, to set or get the value of a TextInput, we will use `.props.value`. Simple as that.
 
